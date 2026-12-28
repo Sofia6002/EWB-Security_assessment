@@ -19,6 +19,6 @@ Only my own VM (192.168.44.128) on an isolated VMware host-only network (VMnet2)
 
 ## Files
 - `Security_Assessment_Report.pdf`: full report
-- `MiniProject.zip`: submission package
+- `Sofia_MiniProject.zip`: submission package
 - `screenshots/`: S1 lab, S2 passive recon, S3 quick scan, S4 default scripts, S5 FTP backdoor, S6 web scan
 - `scans/`: raw outputs (recon: whois, dns, subdomains, passive_notes; scanning: hosts, quick, allports, ver, scripts; analysis: ftp_*, smb_*, whatweb, nikto, searchsploit, port*, irc_version, cve_notes)
