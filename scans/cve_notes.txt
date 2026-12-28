@@ -1,0 +1,4 @@
+Source: nvd.nist.gov, checked 2026-12-28
+CVE-2011-2523 (vsftpd 2.3.4): 9.8 Critical, CVSS v3.x
+CVE-2007-2447 (Samba 3.0.20): 6.0 Medium, CVSS v2
+CVE-2010-2075 (UnrealIRCd 3.2.8.1): 7.5 High, CVSS v2

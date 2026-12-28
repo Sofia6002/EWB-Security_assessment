@@ -1,0 +1,20 @@
+:irc.Metasploitable.LAN NOTICE AUTH :*** Looking up your hostname...
+:irc.Metasploitable.LAN NOTICE AUTH :*** Couldn't resolve your hostname; using your IP address instead
+:irc.Metasploitable.LAN 001 audit :Welcome to the TestIRC IRC Network audit!audit@192.168.44.129
+:irc.Metasploitable.LAN 002 audit :Your host is irc.Metasploitable.LAN, running version Unreal3.2.8.1
+:irc.Metasploitable.LAN 003 audit :This server was created Sun May 20 2012 at 14:04:37 EDT
+:irc.Metasploitable.LAN 004 audit irc.Metasploitable.LAN Unreal3.2.8.1 iowghraAsORTVSxNCWqBzvdHtGp lvhopsmntikrRcaqOALQbSeIKVfMCuzNTGj
+:irc.Metasploitable.LAN 005 audit UHNAMES NAMESX SAFELIST HCN MAXCHANNELS=30 CHANLIMIT=#:30 MAXLIST=b:60,e:60,I:60 NICKLEN=30 CHANNELLEN=32 TOPICLEN=307 KICKLEN=307 AWAYLEN=307 MAXTARGETS=20 :are supported by this server
+:irc.Metasploitable.LAN 005 audit WALLCHOPS WATCH=128 WATCHOPTS=A SILENCE=15 MODES=12 CHANTYPES=# PREFIX=(qaohv)~&@%+ CHANMODES=beI,kfL,lj,psmntirRcOAQKVCuzNSMTG NETWORK=TestIRC CASEMAPPING=ascii EXTBAN=~,cqnr ELIST=MNUCT STATUSMSG=~&@%+ :are supported by this server
+:irc.Metasploitable.LAN 005 audit EXCEPTS INVEX CMDS=KNOCK,MAP,DCCALLOW,USERIP :are supported by this server
+:irc.Metasploitable.LAN 251 audit :There are 1 users and 0 invisible on 1 servers
+:irc.Metasploitable.LAN 255 audit :I have 1 clients and 0 servers
+:irc.Metasploitable.LAN 265 audit :Current Local Users: 1  Max: 1
+:irc.Metasploitable.LAN 266 audit :Current Global Users: 1  Max: 1
+:irc.Metasploitable.LAN 422 audit :MOTD File is missing
+:audit MODE audit :+ix
+:irc.Metasploitable.LAN 351 audit Unreal3.2.8.1. irc.Metasploitable.LAN :FhiXOoE [*=2309]
+:irc.Metasploitable.LAN 005 audit UHNAMES NAMESX SAFELIST HCN MAXCHANNELS=30 CHANLIMIT=#:30 MAXLIST=b:60,e:60,I:60 NICKLEN=30 CHANNELLEN=32 TOPICLEN=307 KICKLEN=307 AWAYLEN=307 MAXTARGETS=20 :are supported by this server
+:irc.Metasploitable.LAN 005 audit WALLCHOPS WATCH=128 WATCHOPTS=A SILENCE=15 MODES=12 CHANTYPES=# PREFIX=(qaohv)~&@%+ CHANMODES=beI,kfL,lj,psmntirRcOAQKVCuzNSMTG NETWORK=TestIRC CASEMAPPING=ascii EXTBAN=~,cqnr ELIST=MNUCT STATUSMSG=~&@%+ :are supported by this server
+:irc.Metasploitable.LAN 005 audit EXCEPTS INVEX CMDS=KNOCK,MAP,DCCALLOW,USERIP :are supported by this server
+ERROR :Closing Link: audit[192.168.44.129] (Quit: audit)

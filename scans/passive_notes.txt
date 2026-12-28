@@ -1,0 +1,5 @@
+Google search: site:nmap.org filetype:pdf
+- Table of Contents (nmap.org/book, 17 pages)
+- Host Discovery with nmap (nmap.org/docs, 16 pages)
+- The TCP Split Handshake (nmap.org/misc)
+crt.sh returned 502 Bad Gateway; certificate names checked via Cert Spotter (subdomains.txt)
